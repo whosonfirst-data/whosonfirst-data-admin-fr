@@ -68,17 +68,11 @@
     "name:azb_x_preferred":[
         "\u0634\u0631"
     ],
-    "name:aze_x_preferred":[
-        "\u015eer"
-    ],
     "name:bcl_x_preferred":[
         "Cher"
     ],
     "name:bel_x_preferred":[
         "\u0428\u044d\u0440"
-    ],
-    "name:ben_x_preferred":[
-        "\u09b6\u09c7\u09b0"
     ],
     "name:bos_x_preferred":[
         "Cher"
@@ -97,9 +91,6 @@
     ],
     "name:ces_x_preferred":[
         "Cher"
-    ],
-    "name:ckb_x_preferred":[
-        "\u0634\u06ce\u0631"
     ],
     "name:cym_x_preferred":[
         "Cher"
@@ -158,12 +149,6 @@
     "name:hbs_x_preferred":[
         "Cher"
     ],
-    "name:heb_x_preferred":[
-        "\u05e9\u05e8"
-    ],
-    "name:hin_x_preferred":[
-        "\u0936\u0948\u0930"
-    ],
     "name:hrv_x_preferred":[
         "Cher"
     ],
@@ -194,9 +179,6 @@
     "name:ita_x_preferred":[
         "Cher"
     ],
-    "name:jpn_x_preferred":[
-        "\u30b7\u30a7\u30fc\u30eb"
-    ],
     "name:kas_x_preferred":[
         "\u0634\u0631"
     ],
@@ -205,9 +187,6 @@
     ],
     "name:kaz_x_preferred":[
         "\u0428\u0435\u0440"
-    ],
-    "name:kor_x_preferred":[
-        "\uc170\uc5b4"
     ],
     "name:kur_x_preferred":[
         "Cher"
@@ -229,9 +208,6 @@
     ],
     "name:ltz_x_preferred":[
         "Cher"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d37\u0d46\u0d7c"
     ],
     "name:mkd_x_preferred":[
         "\u0428\u0435\u0440"
@@ -269,14 +245,8 @@
     "name:pag_x_preferred":[
         "Cher"
     ],
-    "name:pan_x_preferred":[
-        "\u0a38\u0a3c\u0a48\u0a30"
-    ],
     "name:pap_x_preferred":[
         "Cher"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0634\u06cc\u0631"
     ],
     "name:pol_x_preferred":[
         "Cher"
@@ -329,9 +299,6 @@
     "name:tgl_x_preferred":[
         "Cher"
     ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e0a\u0e23\u0e4c"
-    ],
     "name:tur_x_preferred":[
         "Cher"
     ],
@@ -358,9 +325,6 @@
     ],
     "name:yor_x_preferred":[
         "Cher"
-    ],
-    "name:zho_x_preferred":[
-        "\u96ea\u5152"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"FRA",
@@ -465,7 +429,7 @@
         "gp:id":12597136,
         "hasc:id":"FR.CN.CH",
         "iso:code":"FR-18",
-        "wd:id":"Q12003"
+        "wd:id":"Q3286"
     },
     "wof:concordances_official":"fra-insee:code",
     "wof:concordances_official_alt":[
@@ -488,7 +452,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695885268,
+    "wof:lastmodified":1796135517,
     "wof:name":"Cher",
     "wof:parent_id":404227461,
     "wof:placetype":"region",

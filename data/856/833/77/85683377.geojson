@@ -56,29 +56,14 @@
     "name:als_x_preferred":[
         "Loire"
     ],
-    "name:amh_x_preferred":[
-        "\u120f\u122d \u12c8\u1295\u12dd"
-    ],
-    "name:ang_x_preferred":[
-        "Ligore"
-    ],
     "name:ara_x_preferred":[
         "\u0644\u0648\u0627\u0631"
-    ],
-    "name:arg_x_preferred":[
-        "R\u00edo Loira"
     ],
     "name:arz_x_preferred":[
         "\u0644\u0648\u0627\u0631"
     ],
-    "name:ast_x_preferred":[
-        "R\u00edu Loira"
-    ],
     "name:azb_x_preferred":[
         "\u0644\u0648\u0622\u0631"
-    ],
-    "name:aze_x_preferred":[
-        "Luara \u00e7ay\u0131"
     ],
     "name:bak_x_preferred":[
         "\u041b\u0443\u0430\u0440\u0430"
@@ -90,15 +75,6 @@
         "\u041b\u044e\u0430\u0440\u0430",
         "\u041b\u0443\u0430\u0440\u0430"
     ],
-    "name:ben_x_preferred":[
-        "\u09b2\u09cb\u09af\u09bc\u09be\u09b0 \u09a8\u09a6\u09c0"
-    ],
-    "name:bho_x_preferred":[
-        "\u0932\u094b\u092f\u0930 \u0928\u0926\u0940"
-    ],
-    "name:bod_x_preferred":[
-        "\u0f63\u0f74\u0f60\u0f74\u0f0b\u0f5d\u0f62\u0f0b\u0f42\u0f59\u0f44\u0f0b\u0f54\u0f7c\u0f0d"
-    ],
     "name:bos_x_preferred":[
         "Loara"
     ],
@@ -107,9 +83,6 @@
     ],
     "name:bul_x_preferred":[
         "\u041b\u043e\u0430\u0440\u0430"
-    ],
-    "name:cat_x_preferred":[
-        "Riu Loira"
     ],
     "name:ceb_x_preferred":[
         "Loire"
@@ -123,26 +96,14 @@
     "name:cos_x_preferred":[
         "Loira"
     ],
-    "name:cym_x_preferred":[
-        "Afon Loire"
-    ],
     "name:dan_x_preferred":[
         "Loire"
     ],
     "name:deu_x_preferred":[
         "Loire"
     ],
-    "name:diq_x_preferred":[
-        "Roy\u00ea Loire"
-    ],
-    "name:ell_x_preferred":[
-        "\u039b\u03af\u03b3\u03b7\u03c1\u03b1\u03c2"
-    ],
     "name:eng_x_preferred":[
         "Loire"
-    ],
-    "name:epo_x_preferred":[
-        "Luaro"
     ],
     "name:est_x_preferred":[
         "Loire"
@@ -174,17 +135,8 @@
     "name:fry_x_preferred":[
         "Loire"
     ],
-    "name:gle_x_preferred":[
-        "An Loire"
-    ],
-    "name:glg_x_preferred":[
-        "R\u00edo Loira"
-    ],
     "name:gsw_x_preferred":[
         "Loire"
-    ],
-    "name:hak_x_preferred":[
-        "Loire-s\u00e9n"
     ],
     "name:hbs_x_preferred":[
         "Loire"
@@ -194,9 +146,6 @@
     ],
     "name:hin_x_preferred":[
         "\u0932\u094b\u0935\u093e \u0928\u0926\u0940"
-    ],
-    "name:hin_x_variant":[
-        "\u0932\u0935\u093e\u0930 \u0928\u0926\u0940"
     ],
     "name:hrv_x_preferred":[
         "Loire"
@@ -210,20 +159,8 @@
     "name:hye_x_preferred":[
         "\u053c\u0578\u0582\u0561\u0580"
     ],
-    "name:ido_x_preferred":[
-        "Fluvio Loire"
-    ],
-    "name:ind_x_preferred":[
-        "Sungai Loire"
-    ],
-    "name:isl_x_preferred":[
-        "Leira"
-    ],
     "name:ita_x_preferred":[
         "Loira"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30ed\u30ef\u30fc\u30eb\u5ddd"
     ],
     "name:kat_x_preferred":[
         "\u10da\u10e3\u10d0\u10e0\u10d0"
@@ -236,9 +173,6 @@
     ],
     "name:kor_x_preferred":[
         "\ub8e8\uc544\ub974 \uac15"
-    ],
-    "name:kor_x_variant":[
-        "\ub8e8\uc544\ub974\uac15"
     ],
     "name:lat_x_preferred":[
         "Liger"
@@ -255,20 +189,8 @@
     "name:ltz_x_preferred":[
         "Loire"
     ],
-    "name:mal_x_preferred":[
-        "\u0d32\u0d4b\u0d2f\u0d7c"
-    ],
-    "name:mar_x_preferred":[
-        "\u0932\u093e\u090a\u0906\u0930 \u0928\u0926\u0940"
-    ],
     "name:mkd_x_preferred":[
         "\u041b\u043e\u0430\u0440\u0430"
-    ],
-    "name:nan_x_preferred":[
-        "Loire Khe"
-    ],
-    "name:nep_x_preferred":[
-        "\u0932\u094b\u0907\u0930"
     ],
     "name:nld_x_preferred":[
         "Loire"
@@ -285,23 +207,11 @@
     "name:oci_x_preferred":[
         "L\u00e9ger"
     ],
-    "name:oss_x_preferred":[
-        "\u041b\u0443\u0430\u0440\u00e6"
-    ],
-    "name:pan_x_preferred":[
-        "\u0a32\u0a41\u0a06\u0a30 \u0a26\u0a30\u0a3f\u0a06"
-    ],
     "name:pms_x_preferred":[
         "L\u00f2ira"
     ],
-    "name:pnb_x_preferred":[
-        "\u0644\u0648\u0627\u0626\u0631"
-    ],
     "name:pol_x_preferred":[
         "Loara"
-    ],
-    "name:por_x_preferred":[
-        "Rio Loire"
     ],
     "name:ron_x_preferred":[
         "Loara"
@@ -321,9 +231,6 @@
     "name:slv_x_preferred":[
         "Loara"
     ],
-    "name:spa_x_preferred":[
-        "R\u00edo Loira"
-    ],
     "name:spa_x_variant":[
         "Loira"
     ],
@@ -333,26 +240,11 @@
     "name:srp_x_preferred":[
         "\u041b\u043e\u0430\u0440\u0430"
     ],
-    "name:swa_x_preferred":[
-        "Mto Loire"
-    ],
     "name:swe_x_preferred":[
         "Loire"
     ],
-    "name:tam_x_preferred":[
-        "\u0bb2\u0bc1\u0bb5\u0bbe\u0bb0\u0bcd \u0b86\u0bb1\u0bc1"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c32\u0c4b\u0c30\u0c40"
-    ],
     "name:tgk_x_preferred":[
         "\u041b\u0443\u0430\u0440\u0430"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e21\u0e48\u0e19\u0e49\u0e33\u0e25\u0e31\u0e27\u0e23\u0e4c"
-    ],
-    "name:tur_x_preferred":[
-        "Loire Nehri"
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0443\u0430\u0440\u0430"
@@ -363,26 +255,11 @@
     "name:uzb_x_preferred":[
         "Luara"
     ],
-    "name:vec_x_preferred":[
-        "Fiume Loira"
-    ],
-    "name:vie_x_preferred":[
-        "S\u00f4ng Loire"
-    ],
     "name:vls_x_preferred":[
         "Loire"
     ],
-    "name:wuu_x_preferred":[
-        "\u5362\u74e6\u5c14\u6cb3"
-    ],
     "name:xmf_x_preferred":[
         "\u10da\u10e3\u10d0\u10e0\u10d0"
-    ],
-    "name:yue_x_preferred":[
-        "\u76e7\u83ef\u723e\u6cb3"
-    ],
-    "name:zho_x_preferred":[
-        "\u5362\u74e6\u5c14\u6cb3"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"FRA",
@@ -488,7 +365,7 @@
         "gp:id":12597165,
         "hasc:id":"FR.AR.LR",
         "iso:code":"FR-42",
-        "wd:id":"Q1469"
+        "wd:id":"Q12569"
     },
     "wof:concordances_official":"fra-insee:code",
     "wof:concordances_official_alt":[
@@ -512,7 +389,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695885264,
+    "wof:lastmodified":1796135517,
     "wof:name":"Loire",
     "wof:parent_id":1108826389,
     "wof:placetype":"region",

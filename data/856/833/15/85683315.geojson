@@ -107,9 +107,6 @@
     "name:glg_x_preferred":[
         "Var"
     ],
-    "name:heb_x_preferred":[
-        "\u05d5\u05d0\u05e8"
-    ],
     "name:hun_x_preferred":[
         "Var"
     ],
@@ -160,9 +157,6 @@
     ],
     "name:swe_x_preferred":[
         "Var"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e27\u0e32\u0e23\u0e4c"
     ],
     "name:ukr_x_preferred":[
         "\u0412\u0430\u0440"
@@ -281,7 +275,7 @@
         "hasc:id":"FR.PR.VR",
         "iso:code":"FR-83",
         "unlc:id":"FR-83",
-        "wd:id":"Q225734"
+        "wd:id":"Q12789"
     },
     "wof:concordances_official":"fra-insee:code",
     "wof:concordances_official_alt":[
@@ -304,7 +298,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695885263,
+    "wof:lastmodified":1796135517,
     "wof:name":"Var",
     "wof:parent_id":404227445,
     "wof:placetype":"region",
